@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-toolkit-pro"
+version = "1.0.0"
+description = "Zero-dependency PDF text-layer toolkit: parse, merge, split, extract tables, rename and archive office PDFs in batch"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "pdf-toolkit-pro contributors" }]
+keywords = ["pdf", "text-extraction", "merge", "split", "csv", "batch", "office"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business",
+    "Topic :: Text Processing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/example/pdf-toolkit-pro"
+
+[tool.setuptools.packages.find]
+where = ["src"]
